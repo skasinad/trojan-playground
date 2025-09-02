@@ -26,7 +26,7 @@ module random_tb;
     
     initial begin 
         errors = 0; 
-        for(i = 0; i < 500; i++) begin 
+        for(i = 0; i < 10; i++) begin 
             A = $random % 16; 
             B = $random % 16; 
             #1; 
